@@ -18,6 +18,10 @@ Construo plataformas web do backend ao deploy: APIs em Django/DRF, interfaces em
 
 `Python` `Django` `DRF` `Celery` · `TypeScript` `React` `Next.js` `Tailwind` · `PostgreSQL` `pgvector` `Supabase` · `Docker` `GitHub Actions` `Caddy` `VPS Linux`
 
+### Design
+
+`Web Design` `UI Design` `Adobe Photoshop` `Adobe Illustrator`
+
 ### Contato
 
 📧 andre100.afs@gmail.com
