@@ -1,6 +1,6 @@
 ## André Ferreira Santana
 
-Desenvolvedor full-stack — Bacharel em Sistemas de Informação (2024).
+Desenvolvedor full-stack — Bacharel em Sistemas de Informação (2026).
 Construo plataformas web do backend ao deploy: APIs em Django/DRF, interfaces em React/Next.js e infra em VPS Linux.
 
 ### Onde eu trabalho
@@ -12,7 +12,7 @@ Construo plataformas web do backend ao deploy: APIs em Django/DRF, interfaces em
 
 - 🌐 [forumdoacre.org.br](https://forumdoacre.org.br) — site público do Fórum (Next.js + WordPress headless)
 - 🔐 [intranet.forumdoacre.org.br](https://intranet.forumdoacre.org.br) — sistema interno (React + Django)
-- 🌐 [zeadriano.com.br](https://zeadriano.com.br) — site institucional
+- 🌐 [zeadriano.com.br](https://zeadriano.com.br) — Portal do Deputado Federal Zé Adriano
 
 ### Stack
 
